@@ -1,0 +1,8 @@
+node_modules
+.next
+dist
+.git
+.vscode
+.env*
+Dockerfile
+docker-compose.yml
